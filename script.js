@@ -168,7 +168,7 @@ image.addEventListener("click", function () {
     videos.src = "./videos/hero-cut-2.mp4";
 
     setTimeout(() => {
-      player.pause();
+      // player.pause();
       player.src = "./videos/hero-cut-2.mp4";
     }, 1000);
 
@@ -198,7 +198,7 @@ image.addEventListener("click", function () {
     videos.src = "./videos/hero-cut-3.mp4";
 
     setTimeout(() => {
-      player.pause();
+      // player.pause();
       player.src = "./videos/hero-cut-3.mp4";
     }, 1000);
     videos.style.opacity = 1;
@@ -227,7 +227,7 @@ image.addEventListener("click", function () {
     videos.src = "./videos/hero-cut-4.mp4";
 
     setTimeout(() => {
-      player.pause();
+      // player.pause();
       player.src = "./videos/hero-cut-4.mp4";
     }, 1000);
     videos.style.opacity = 1;
@@ -256,7 +256,7 @@ image.addEventListener("click", function () {
     videos.src = "./videos/hero-cut-1.mp4";
 
     setTimeout(() => {
-      player.pause();
+      // player.pause();
       player.src = "./videos/hero-cut-1.mp4";
     }, 1000);
     videos.style.opacity = 1;
@@ -363,14 +363,14 @@ gsap.to(".page2 .container", {
 });
 
 /* ---------------- BENTO VIDEO PLAYBACK ---------------- */
-const cardVideos = document.querySelectorAll(".cards");
+// const cardVideos = document.querySelectorAll(".cards");
 
-cardVideos.forEach((video) => {
-  const card = video.closest(".bento-card") || video;
-  card.addEventListener("mouseenter", () => {
-    video.play().catch(() => {});
-  });
-  card.addEventListener("mouseleave", () => {
-    video.pause();
-  });
-});
+// cardVideos.forEach((video) => {
+//   const card = video.closest(".bento-card") || video;
+//   card.addEventListener("mouseenter", () => {
+//     video.play().catch(() => {});
+//   });
+//   card.addEventListener("mouseleave", () => {
+//     video.pause();
+//   });
+// });
