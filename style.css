@@ -438,14 +438,14 @@ button {
   z-index: 10;
 }
 
-.player video {
+.player img {
   height: 100%;
   width: 100%;
   object-fit: cover;
   z-index: 10;
 }
 
-.videos2 video {
+.videos2 img {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
@@ -458,12 +458,12 @@ button {
   z-index: 50;
 }
 
-.videos2 video:hover {
+.videos2 img:hover {
   opacity: 1;
   border-radius: 20px;
 }
 
-.videos video {
+.videos img {
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);

@@ -151,9 +151,9 @@ setTimeout(dismissLoader, 5000);
 
 // -----------------Page 1 Center Section------------------------
 
-let image = document.querySelector(".videos2 video");
-let videos = document.querySelector(".videos video");
-let player = document.querySelector(".player video");
+let image = document.querySelector(".videos2 img");
+let videos = document.querySelector(".videos img");
+let player = document.querySelector(".player img");
 let flag = 0;
 
 image.addEventListener("click", function () {
@@ -161,26 +161,26 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "./videos/hero-cut-3.mp4";
+      image.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "./videos/hero-cut-2.mp4";
+    videos.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
 
     setTimeout(() => {
       // player.pause();
-      player.src = "./videos/hero-cut-2.mp4";
+      player.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
     }, 1000);
 
     videos.style.opacity = 1;
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "225px",
       width: "225px",
       duration: 0,
     });
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "100%",
       width: "100%",
       duration: 1,
@@ -191,25 +191,25 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "./videos/hero-cut-4.mp4";
+      image.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "./videos/hero-cut-3.mp4";
+    videos.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
 
     setTimeout(() => {
       // player.pause();
-      player.src = "./videos/hero-cut-3.mp4";
+      player.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
     }, 1000);
     videos.style.opacity = 1;
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "225px",
       width: "225px",
       duration: 0,
     });
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "100%",
       width: "100%",
       duration: 1,
@@ -220,25 +220,25 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "./videos/hero-cut-1.mp4";
+      image.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "./videos/hero-cut-4.mp4";
+    videos.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
 
     setTimeout(() => {
       // player.pause();
-      player.src = "./videos/hero-cut-4.mp4";
+      player.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
     }, 1000);
     videos.style.opacity = 1;
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "225px",
       width: "225px",
       duration: 0,
     });
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "100%",
       width: "100%",
       duration: 1,
@@ -249,25 +249,25 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "./videos/hero-cut-2.mp4";
+      image.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "./videos/hero-cut-1.mp4";
+    videos.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
 
     setTimeout(() => {
       // player.pause();
-      player.src = "./videos/hero-cut-1.mp4";
+      player.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
     }, 1000);
     videos.style.opacity = 1;
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "225px",
       width: "225px",
       duration: 0,
     });
 
-    gsap.to(".videos video", {
+    gsap.to(".videos img", {
       height: "100%",
       width: "100%",
       duration: 1,
