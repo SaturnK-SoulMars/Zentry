@@ -161,15 +161,14 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
+      image.src = "./images/hero3.jpg";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+    videos.src = "./images/hero2.webp";
 
     setTimeout(() => {
-      // player.pause();
-      player.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+      player.src = "./images/hero2.webp";
     }, 1000);
 
     videos.style.opacity = 1;
@@ -191,15 +190,14 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
+      image.src = "./images/hero4.webp";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
+    videos.src = "./images/hero3.jpg";
 
     setTimeout(() => {
-      // player.pause();
-      player.src = "https://imgs.search.brave.com/UZp6CGytQf5cUEOlOQevKUFOKSyS_qAWF8RMwdc_89k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92YXN0/cGhvdG9zLmNvbS9m/aWxlcy91cGxvYWRz/L3Bob3Rvcy8xMDE0/OS9qYXNwZXItbmF0/aW9uYWwtcGFyay1s/YW5kc2NhcGUtbS5q/cGc_dj0yMDIyMDcx/MjA0MzUyMQ";
+      player.src = "./images/hero3.jpg";
     }, 1000);
     videos.style.opacity = 1;
 
@@ -220,15 +218,14 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+      image.src = "./images/hero1.jpg";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
+    videos.src = "./images/hero4.webp";
 
     setTimeout(() => {
-      // player.pause();
-      player.src = "https://imgs.search.brave.com/iQMhgY-QEiAYhPho6odVYwOr0e9KE9dULttjMp7CMEo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmcu/cG5ndHJlZS5jb20v/dGh1bWJfYmFjay9m/aDI2MC9iYWNrZ3Jv/dW5kLzIwMjQwNzMx/L3BuZ3RyZWUtYmVh/dXRpZnVsLWxha2Ut/d2l0aC1hdXR1bW4t/bGVhdmVzLWF1dHVt/bi1uYXR1cmUtYmFj/a2dyb3VuZC1pbWFn/ZV8xNTkzNzQyMy5q/cGc";
+      player.src = "./images/hero4.webp";
     }, 1000);
     videos.style.opacity = 1;
 
@@ -249,15 +246,14 @@ image.addEventListener("click", function () {
     image.style.display = "none";
 
     setTimeout(() => {
-      image.src = "https://imgs.search.brave.com/cLy0zmIx6kTTvWZyry2joPkgsk1wl55TfwHg75kW-fI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE1/MzMwOTQ2OTI5NzEt/NWY0YzU2ZWMxMzM5/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+      image.src = "./images/hero2.webp";
       image.style.display = "block";
     }, 1000);
 
-    videos.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+    videos.src = "./images/hero1.jpg";
 
     setTimeout(() => {
-      // player.pause();
-      player.src = "https://imgs.search.brave.com/E0BIUzPRkyTkGvVi88j2aTwUWzk_3PKhyIaGlpyzmJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE3/NjcyMjAyMjU5NTEt/ZmEyZmJiNWUzNjUx/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU5Id3hNakEzZkRB/PQ";
+      player.src = "./images/hero1.jpg";
     }, 1000);
     videos.style.opacity = 1;
 
@@ -317,6 +313,7 @@ gsap.to(".videos video", {
   },
 });
 
+// Page 2 headings ----------------------------
 gsap
   .timeline({
     scrollTrigger: {
@@ -361,16 +358,3 @@ gsap.to(".page2 .container", {
     scrub: 1,
   },
 });
-
-/* ---------------- BENTO VIDEO PLAYBACK ---------------- */
-// const cardVideos = document.querySelectorAll(".cards");
-
-// cardVideos.forEach((video) => {
-//   const card = video.closest(".bento-card") || video;
-//   card.addEventListener("mouseenter", () => {
-//     video.play().catch(() => {});
-//   });
-//   card.addEventListener("mouseleave", () => {
-//     video.pause();
-//   });
-// });

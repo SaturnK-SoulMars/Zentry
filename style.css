@@ -558,6 +558,7 @@ button {
 
 /* ---------------- PAGE 2 (ABOUT / PORTAL) ---------------- */
 
+
 .page2 {
   position: relative;
   width: 100%;
@@ -679,6 +680,7 @@ button {
   line-height: 1.5;
 }
 
+
 /* ---------------- PAGE 3 (BENTO UNIVERSE) ---------------- */
 
 .page3 {
@@ -722,7 +724,7 @@ button {
   border-color: rgba(237, 255, 102, 0.45);
 }
 
-.bento-card video {
+.bento-card img {
   height: 100%;
   width: 100%;
   object-fit: cover;
@@ -730,7 +732,7 @@ button {
   transition: transform 0.8s var(--ease-out);
 }
 
-.bento-card:hover video {
+.bento-card:hover img {
   transform: scale(1.04);
 }
 
@@ -1064,7 +1066,7 @@ button {
     min-height: 540px;
   }
 
-  .videos2 video {
+  .videos2 img {
     height: 170px;
     width: 170px;
   }
