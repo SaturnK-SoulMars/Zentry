@@ -10,12 +10,31 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css" />
+  <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+
+  <!-- Responsive SVG clip-paths (objectBoundingBox) -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+    <defs>
+      <clipPath id="shard-clip-1" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0.976 0.238 Q 1.000 0.248 0.993 0.275 L 0.802 0.971 Q 0.794 0.998 0.770 0.988 L 0.025 0.661 Q 0.000 0.650 0.015 0.627 L 0.390 0.023 Q 0.405 0.000 0.430 0.010 Z" />
+      </clipPath>
+      <clipPath id="shard-clip-2" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0.963 0.005 Q 0.999 0.001 0.995 0.036 L 0.896 0.843 Q 0.892 0.878 0.856 0.884 L 0.150 0.996 Q 0.114 1.000 0.110 0.967 L 0.003 0.159 Q 0.000 0.125 0.035 0.120 Z" />
+      </clipPath>
+      <clipPath id="shard-clip-3" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0.980 0.131 Q 1.000 0.134 0.994 0.152 L 0.694 0.962 Q 0.687 0.979 0.667 0.980 L 0.021 0.999 Q 0.000 1.000 0.003 0.982 L 0.185 0.019 Q 0.189 0.001 0.209 0.004 Z" />
+      </clipPath>
+    </defs>
+  </svg>
 
   <div class="loader">
     <div class="loader-inner">
@@ -74,7 +93,7 @@
       <a href="#who-we-are" class="nav-link">ABOUT</a>
       <a href="#contact" class="nav-link">CONTACT</a>
       <button type="button" class="audio-toggle" id="audioToggle" aria-pressed="false">
-        <span class="audio-label">AUDIO : OFF</span>
+        <span>AUDIO : OFF</span>
       </button>
     </nav>
 
@@ -96,10 +115,7 @@
       <a href="#contact" class="mobile-link">CONTACT</a>
     </div>
     <button type="button" class="audio-toggle mobile-audio-toggle" id="mobileAudioToggle" aria-pressed="false">
-      <span class="audio-label">AUDIO : OFF</span>
-      <span class="audio-bars" aria-hidden="true">
-        <span></span><span></span><span></span><span></span>
-      </span>
+      <span>AUDIO : OFF</span>
     </button>
   </div>
 
@@ -193,7 +209,7 @@
 
           <button type="button">COMING SOON</button>
         </div>
-        <img class="cards" src="./images/bento.png" alt="">
+        <img src="./images/bento.png" alt="">
       </div>
 
       <div class="box2">
@@ -210,7 +226,7 @@
             <button type="button">COMING SOON</button>
           </div>
 
-          <img class="cards" src="./images/bento2.png" alt="">
+          <img src="./images/bento2.png" alt="">
         </div>
         <div class="section2">
           <div class="section2-box1 bento-card">
@@ -225,7 +241,7 @@
 
               <button type="button">COMING SOON</button>
             </div>
-            <img class="cards" src="./images/bento3.png" alt="">
+            <img src="./images/bento3.png" alt="">
           </div>
           <div class="section2-box2 bento-card">
             <div class="page3-box1-heading">
@@ -240,7 +256,7 @@
               <button type="button">COMING SOON</button>
             </div>
 
-            <img class="cards" src="./images/bento4.png" alt="">
+            <img src="./images/bento4.png" alt="">
           </div>
         </div>
       </div>
@@ -261,7 +277,7 @@
           </svg>
         </div>
         <div class="box3-section2 bento-card">
-          <img class="cards" src="./images/radiant.webp" alt="">
+          <img src="./images/radiant.webp" alt="">
         </div>
       </div>
     </section>
@@ -305,16 +321,169 @@
       </div>
     </section>
 
-  </div>
+    <div class="page6" id="who-we-are">
+      <h3>WHO WE ARE</h3>
 
+      <div class="line1">
+        <h1>WE'RE B<b>U</b>ILDING</h1>
+      </div>
+
+      <div class="line2">
+        <h1>A NEW</h1>
+        <div>
+          <img src="./images/about-entry-1@md.webp" alt="" />
+        </div>
+        <h1>REALIT<b>Y</b></h1>
+      </div>
+
+      <div class="line1">
+        <h1>THAT REW<b>A</b>RDS</h1>
+      </div>
+
+      <div class="line2">
+        <h1>PLAY<b>E</b>RS</h1>
+        <div>
+          <img src="./images/about-entry-2@md.webp" alt="" />
+        </div>
+        <h1>AND</h1>
+      </div>
+
+      <div class="line1">
+        <h1>E<b>M</b>POWERS</h1>
+      </div>
+
+      <div class="line1">
+        <h1>HU<b>M</b>ANS & AI</h1>
+      </div>
+
+      <div class="line2">
+        <h1>TO</h1>
+        <div>
+          <img src="./images/about-entry-3@md.webp" alt="" />
+        </div>
+        <h1>THRI<b>V</b>E</h1>
+      </div>
+
+      <div class="para">
+        <p>
+          Zentry envisions a future where players, emerging tech, and a new
+          economy unite at the convergence of gaming and AI.
+        </p>
+      </div>
+
+      <button type="button">DISCOVER WHO WE ARE</button>
+    </div>
+
+    <div class="page7">
+      <div class="page7-heading">
+        <h3>OUR UNIVERSE IN NUTSHELL</h3>
+        <h1>ZE<b>N</b>TRY AT A GLAN<b>C</b>E</h1>
+      </div>
+
+      <div class="page7-section">
+        <div class="page7-section1">
+          <div class="page7-section1-box1">
+            <div class="page7-section1-box1-heading">
+              <h3>Products</h3>
+              <h1>4<b>+</b></h1>
+            </div>
+            <video autoplay loop muted src="./videos/card-1@lg.webm"></video>
+          </div>
+          <div class="page7-section1-box2">
+            <h1>3<b>0</b>+</h1>
+            <h3>Partners</h3>
+          </div>
+          <div class="page7-section1-box3">
+            <div class="page7-section1-box1-heading">
+              <h3>Treasury</h3>
+              <h1>140<b>M+</b></h1>
+            </div>
+            <video autoplay loop muted src="./videos/card-2@lg.webm"></video>
+          </div>
+        </div>
+        <div class="page7-section2">
+          <div class="page7-section2-box1">
+            <img src="./images/card2@sm.webp" alt="" />
+          </div>
+
+          <div class="page7-section2-box2">
+            <div class="heading">
+              <h1>W<b>O</b>RLD-CLASS B<b>A</b>CKERS</h1>
+            </div>
+
+            <div class="list">
+              <p>COINBASE</p>
+              <p>YZI LABS</p>
+              <p>SPARTAN</p>
+              <p>LONGHASH</p>
+              <p>PANTERA CAPITAL</p>
+              <p>ANIMOCA BRANDS</p>
+              <p>DEFIANCE CAPITAL</p>
+              <p>PLAY VENTURES</p>
+              <p>SKYVISION CAPITAL</p>
+              <p>VESSEL CAPITAL</p>
+              <p>ARCHE FUND</p>
+            </div>
+          </div>
+
+          <div class="page7-section2-box3">
+            <div class="heading">
+              <p>Revenue generated 2024</p>
+            </div>
+
+            <div class="head">
+              <h1>40<b>M</b></h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="page8" id="contact">
+      <div class="page8-box">
+        <div class="page8-content">
+          <h3>JOIN ZENTRY</h3>
+          <h1>LET'S B<b>U</b>ILD THE</h1>
+          <h1>NEW ERA OF G<b>A</b>MING</h1>
+          <h1>T<b>O</b>GETHER.</h1>
+          <button type="button">CONTACT US</button>
+        </div>
+
+        <div class="page8-img1">
+          <img src="./images/page8-img1.webp" alt="" />
+        </div>
+
+        <div class="page8-img2">
+          <img src="./images/page8-img2.webp" alt="" />
+        </div>
+      </div>
+
+      <div class="page8-img3">
+        <img src="./images/page8-img3.webp" alt="" />
+      </div>
+    </section>
+
+    <footer class="page9">
+      <div class="page9-heading">
+        <h1>Z</h1>
+        <h1>E</h1>
+        <h1>N</h1>
+        <h1>T</h1>
+        <h1>R</h1>
+        <h1>Y</h1>
+      </div>
+    </footer>
+
+
+  </div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
     integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
     integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sheryjs/dist/Shery.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sheryjs/dist/Shery.js"></script>
   <script src="script.js"></script>
 </body>
 

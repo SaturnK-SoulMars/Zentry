@@ -364,3 +364,59 @@ gsap.to(".page2 .container", {
     scrub: 1,
   },
 });
+
+// ----------------------------------
+/* ---------------- PAGE 6 INTERACTIVE SQUARES ---------------- */
+  const page6Squares = document.querySelectorAll(".page6 .line2 div");
+  page6Squares.forEach((box) => {
+    box.addEventListener("click", () => {
+      const wasActive = box.classList.contains("is-active");
+      page6Squares.forEach((el) => el.classList.remove("is-active"));
+      if (!wasActive) box.classList.add("is-active");
+    });
+  });
+/* ---------------- DESKTOP POINTER INTERACTIONS ---------------- */
+    // Smooth GSAP magnetic letters in footer
+    document.querySelectorAll(".page9-heading h1").forEach((letter) => {
+      const xTo = gsap.quickTo(letter, "x", {
+        duration: 0.45,
+        ease: "power3.out",
+      });
+      const yTo = gsap.quickTo(letter, "y", {
+        duration: 0.45,
+        ease: "power3.out",
+      });
+
+      letter.addEventListener("mousemove", (e) => {
+        const rect = letter.getBoundingClientRect();
+        const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
+        const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
+        xTo(dx);
+        yTo(dy);
+      });
+
+      letter.addEventListener("mouseleave", () => {
+        xTo(0);
+        yTo(0);
+      });
+    });
+
+    // Optional Shery.js magnetics guarded safely for desktop
+    if (typeof Shery !== "undefined") {
+      try {
+        Shery.makeMagnet(".page4 .container2 img", {
+          ease: "cubic-bezier(0.23, 1, 0.320, 1)",
+          duration: 1,
+        });
+        Shery.makeMagnet(".page6 .line2 div", {
+          ease: "cubic-bezier(0.23, 1, 0.320, 1)",
+          duration: 1,
+        });
+        Shery.makeMagnet(".page8-img1 img, .page8-img2 img, .page8-img3 img", {
+          ease: "cubic-bezier(0.23, 1, 0.320, 1)",
+          duration: 0.9,
+        });
+      } catch (_) {
+        // Ignore if Shery CDN fails to initialize
+      }
+    }
