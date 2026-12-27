@@ -2,8 +2,8 @@
 @font-face {
   font-family: "ZENTRY";
   src:
-    url("./fonts/zentry-regular.woff2") format("woff2"),
-    url("./fonts/zentry-regular.woff") format("woff");
+    url("./fonts/ZENTRY-Regular.woff2") format("woff2"),
+    url("./fonts/ZENTRY-Regular.woff2") format("woff");
   font-weight: 100 900; /* one file for all weights, so no fake bold */
   font-style: normal;
   font-display: swap;
