@@ -1,5 +1,11 @@
 gsap.registerPlugin(ScrollTrigger);
 
+// Always start at the top: stop the browser restoring an old scroll position
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+ScrollTrigger.clearScrollMemory("manual");
+window.scrollTo(0, 0);
+const startTime = Date.now();
+
 const lenis = new Lenis({
   duration: 1.15,
   easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
