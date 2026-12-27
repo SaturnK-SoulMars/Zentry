@@ -63,7 +63,7 @@ button {
   width: 100%;
   height: 100dvh;
   /* background-color: var(--bg-lavender); */
-  background-color: #fff;;
+  background-color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -558,7 +558,6 @@ button {
 
 /* ---------------- PAGE 2 (ABOUT / PORTAL) ---------------- */
 
-
 .page2 {
   position: relative;
   width: 100%;
@@ -680,7 +679,6 @@ button {
   line-height: 1.5;
 }
 
-
 /* ---------------- PAGE 3 (BENTO UNIVERSE) ---------------- */
 
 .page3 {
@@ -717,11 +715,6 @@ button {
     transform 0.65s var(--ease-out),
     border-color 0.45s ease;
   will-change: transform;
-}
-
-.bento-card:hover {
-  transform: scale(0.985);
-  border-color: rgba(237, 255, 102, 0.45);
 }
 
 .bento-card img {
@@ -872,6 +865,177 @@ button {
   min-height: clamp(240px, 42vh, 420px);
 }
 
+/* ---------------- PAGE 4 (STORY OF A HIDDEN REALM) ---------------- */
+.page4 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: max(159vh, 56rem);
+  padding-top: 10vh;
+  overflow: hidden;
+  background-color: #000;
+  color: #dfdff2;
+}
+
+.page4 .heading2,
+.page4 .heading3 {
+  width: 100%;
+  padding-inline: 1rem;
+  text-align: center;
+}
+
+.page4 .heading3 {
+  position: relative;
+  z-index: 50;
+  mix-blend-mode: difference;
+}
+
+.container2 {
+  position: absolute;
+  top: 0;
+  left: 5%;
+  z-index: 25;
+  width: 100%;
+  height: 120vh;
+  overflow: hidden;
+  /* percentages, so the shape scales with the box */
+  clip-path: polygon(22% 21%, 69% 30%, 81% 73%, 24% 100%);
+}
+
+.container2 img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heading4 {
+  position: absolute;
+  right: 4vw;
+  bottom: 22%;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  width: clamp(16rem, 23vw, 28rem);
+}
+
+.heading4 p {
+  color: #fff;
+  font-size: clamp(0.9rem, 1.05vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.heading4 h2 {
+  padding: 0.65em 1.1em;
+  border-radius: 999px;
+  background-color: #fff;
+  color: #000;
+  font-size: clamp(0.7rem, 0.8vw, 0.95rem);
+  font-weight: 700;
+}
+
+/* tablets and phones: stack everything in normal flow */
+@media (max-width: 1024px) {
+  .page4 {
+    min-height: 0;
+    padding: 4rem 0;
+  }
+
+  .container2 {
+    position: relative;
+    left: 0;
+    width: min(92%, 760px);
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-top: 1.5rem;
+    clip-path: polygon(3% 4%, 88% 9%, 98% 88%, 7% 100%);
+  }
+
+  .heading4 {
+    position: static;
+    align-items: center;
+    width: min(90%, 34rem);
+    margin-top: 2rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .container2 {
+    width: 94%;
+    aspect-ratio: 4 / 5;
+  }
+}
+
+/* ---------------- PAGE 5 (UNIVERSE POWERED BY ZENT) ---------------- */
+
+.page5 {
+  width: 100%;
+  min-height: clamp(500px, 85vh, 920px);
+  background-color: var(--accent-lime);
+  padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 4vw, 3.5rem);
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+  overflow: hidden;
+}
+
+.page5-content {
+  z-index: 10;
+}
+
+.page5 h1 {
+  font-size: clamp(2.8rem, 7vw, 7.25rem);
+  font-family: var(--font-display);
+  line-height: 0.96;
+  max-width: 680px;
+}
+
+.page5 h1 b {
+  font-feature-settings: "ss01";
+}
+
+.page5 button {
+  border: none;
+  padding: 0.9rem 2rem;
+  color: #ffffff;
+  background-color: #000000;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: clamp(0.75rem, 0.85vw, 0.9rem);
+  margin-top: clamp(1.5rem, 3.5vh, 2.5rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: transform 0.35s var(--ease-out), background-color 0.3s ease;
+}
+
+.page5 button:hover {
+  transform: translateY(-2px) scale(1.04);
+  background-color: var(--accent-violet);
+}
+
+.symbol {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1 / 1;
+  justify-self: center;
+  overflow: hidden;
+}
+
+.symbol video {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 /* ---------------- RESPONSIVE BREAKPOINTS ---------------- */
 
 @media (max-width: 1024px) {
@@ -910,26 +1074,6 @@ button {
 
   .box3 {
     grid-template-columns: 1fr;
-  }
-
-  .page4 {
-    min-height: auto;
-  }
-
-  .container2 {
-    width: 94vw;
-    margin-top: -0.75rem;
-  }
-
-  .heading4 {
-    align-items: center;
-    text-align: center;
-    padding-right: 0;
-    margin-top: 1.5rem;
-  }
-
-  .heading4 h2 {
-    margin-right: 0;
   }
 
   .page7 {
